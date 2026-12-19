@@ -13,7 +13,7 @@ RUN apk add --no-cache \
     bash-completion
 
 # Install CLI (version updated by Renovate)
-ARG CLI_VERSION=6.1.1
+ARG CLI_VERSION=6.2.0
 ARG TARGETARCH
 RUN \
     if [ -z "${TARGETARCH}" ]; then \
